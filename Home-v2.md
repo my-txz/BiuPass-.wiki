@@ -19,9 +19,6 @@ Welcome to the BiuPass- wiki!
 
 文件已打包好，不需要安装格外依赖如果遇到文件打不开的情况，请下载 Visual Studio 2022 ，下载链接：https://visualstudio.microsoft.com/zh-hans/downloads/
 
-```bash
-pip install flask
-```
 
 ### 1.3 启动服务 / Run Server
 直接在终端运行主程序。首次运行会自动生成 `config.json` 配置文件。
